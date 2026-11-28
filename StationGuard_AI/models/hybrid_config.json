@@ -1,0 +1,7 @@
+{
+    "threshold": 25,
+    "condition": "lag_0h <= threshold: LightGBM; otherwise: Persistence",
+    "forecast_horizon": "1 hour",
+    "target": "PM2.5",
+    "threshold_validation": "Palangka Raya, June-August 2023"
+}

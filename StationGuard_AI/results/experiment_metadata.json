@@ -1,0 +1,17 @@
+{
+    "project": "StationGuard AI",
+    "version": "1.0",
+    "created_at": "2026-11-28T13:45:08.410401",
+    "dataset": "Indonesia Air Quality: Hourly PM2.5, 31 Cities",
+    "dataset_source": "CAMS Global via Open-Meteo",
+    "target": "pm2_5",
+    "forecast_horizon": "1 hour",
+    "number_of_cities": 31,
+    "number_of_features": 24,
+    "global_model": "LightGBMRegressor",
+    "historical_model": "LightGBMRegressor",
+    "hybrid_threshold": 25,
+    "global_best_iteration": 1998,
+    "historical_best_iteration": 454,
+    "random_seed": 42
+}
